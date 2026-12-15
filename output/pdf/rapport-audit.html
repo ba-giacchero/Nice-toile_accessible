@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit d’accessibilité de Nice Étoile</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #271f1c; background: #f7f0e5; line-height: 1.48; }
+    * { box-sizing: border-box; }
+    body { margin: 0; overflow-wrap: anywhere; }
+    main { max-width: 59rem; margin: auto; background: #fffdf9; }
+    .sheet { padding: clamp(1.2rem, 5vw, 3rem); }
+    .sheet + .sheet { border-top: 1px solid #cbb8a9; }
+    h1, h2, h3 { margin: 0 0 .45em; line-height: 1.15; break-after: avoid; }
+    h1, h2 { font: 400 clamp(1.85rem, 5vw, 2.85rem)/1.08 Georgia, serif; }
+    h3 { font-size: 1.05rem; }
+    p { margin: 0 0 .65rem; }
+    p, li { orphans: 3; widows: 3; }
+    ul, ol { padding-left: 1.4em; margin: .45rem 0 1rem; }
+    li { margin-bottom: .28rem; }
+    a { color: #8d3022; text-underline-offset: .15em; }
+    :focus-visible { outline: 3px solid #144f71; outline-offset: 3px; }
+    code { font-size: .92em; }
+    .kicker { margin-bottom: .7rem; font-size: .82rem; font-weight: 750; color: #8d3022; letter-spacing: .12em; text-transform: uppercase; }
+    .date, .note { color: #56483f; }
+    .lead { font-size: 1.1rem; }
+    .callout { padding: .85rem 1rem .25rem; margin: 1rem 0; border-left: .25rem solid #8d3022; background: #f6e5da; break-inside: avoid; }
+    .entry { padding-top: .75rem; margin-top: .75rem; border-top: 1px solid #cbb8a9; break-inside: avoid; }
+    .table-scroll { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+    caption { text-align: left; font-weight: 650; margin-bottom: .4rem; }
+    th, td { padding: .38rem .48rem; vertical-align: top; border: 1px solid #cbb8a9; text-align: left; }
+    thead th { background: #f6e5da; }
+    .criteria :is(th, td):is(:nth-child(2), :nth-child(3)) { min-width: 5.3em; }
+    tbody tr:nth-child(even) { background: #f7f0e5; }
+    tr { break-inside: avoid; }
+    .sources { padding: .65rem 0 0 1.4rem; }
+    @media print {
+      @page { size: A4; margin: 15mm 15mm 13mm; @bottom-right { content: "Nice Étoile  /  " counter(page); color: #56483f; font: 9pt system-ui; } }
+      :root { background: white; font-size: 11pt; }
+      main { max-width: none; background: white; }
+      .sheet { padding: 0; }
+      .sheet + .sheet { border-top: 0; break-before: page; }
+      .table-scroll { overflow: visible; }
+      table { font-size: 9.1pt; }
+      th, td { padding: .26rem .36rem; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <section class="sheet" aria-labelledby="titre">
+    <p class="kicker">Polytech Nice · Projet d’accessibilité numérique</p>
+    <h1 id="titre">Audit d’accessibilité de Nice Étoile</h1>
+    <p class="date">15 décembre 2026 · Accueil et contact</p>
+    <p class="lead">Deux parcours guident l’adaptation du site du centre commercial. Le visiteur doit pouvoir préparer sa venue et poser une question par écrit, au clavier ou à l’aide d’une technologie d’assistance.</p>
+
+    <div class="callout">
+      <p><strong>Périmètre.</strong> Le rapport présente un diagnostic ciblé des pages officielles et une grille de 20 critères RGAA 4.1.2 appliquée au prototype. Les WCAG 2.2 complètent l’évaluation du focus et des cibles. Le brief pédagogique évoque aussi une page blog. La demande et la diapo des livrables fixent ici le périmètre à l’accueil et au contact.</p>
+    </div>
+
+    <h2>Diagnostic du site officiel</h2>
+    <p>La <a href="https://www.nicetoile.com/accessibilite">déclaration de Nice Étoile</a> indique une non-conformité au RGAA. Elle annonce des travaux sur les contrastes, la navigation clavier, les titres et les alternatives multimédias. Les constats ci-dessous viennent de la consultation des contenus publiés. Le clavier, le rendu des couleurs et le fonctionnement du captcha du site officiel restent à contrôler en conditions réelles.</p>
+
+    <div class="entry">
+      <h3>Accueil · Accès aux informations pratiques</h3>
+      <p>Dans le contenu extrait, les horaires suivent une navigation à sous-menus. Le bloc de tête expose des commandes « Précédent » et « Suivant », puis la page propose de nombreuses offres et entrées d’agenda. Le premier titre apparaît sans intitulé dans l’extraction. Cela motive une vérification des titres et des repères avec un lecteur d’écran.</p>
+      <p><strong>Adaptation.</strong> Afficher les horaires, l’adresse et l’accueil en haut de page. Regrouper les accès utiles sous des titres explicites, avec des entrées stables vers les boutiques, restaurants et services. <a href="https://www.nicetoile.com/">Accueil officiel</a>.</p>
+    </div>
+
+    <div class="entry">
+      <h3>Contact · Accès au canal écrit</h3>
+      <p>Le formulaire officiel requiert la civilité, le prénom, le nom, l’e-mail, l’objet et le message. Une consigne demande de valider un captcha. L’adresse e-mail est publiée aussi dans les mentions légales.</p>
+      <p><strong>Adaptation.</strong> Afficher l’e-mail et le téléphone près du formulaire. Limiter la saisie obligatoire à l’e-mail, au sujet et au message. Ajouter une aide, des erreurs liées aux champs et une étape de relecture sans captcha dans le prototype. <a href="https://www.nicetoile.com/contact">Contact officiel</a> · <a href="https://www.nicetoile.com/mentions-legales">Mentions légales</a>.</p>
+    </div>
+
+    <p class="note">Les horaires du prototype suivent la page officielle « Informations et services », qui distingue le centre de la réception. Des horaires différents figurent dans un en-tête de la déclaration d’accessibilité. <a href="https://www.nicetoile.com/informations">Informations et services</a>.</p>
+  </section>
+
+  <section class="sheet" aria-labelledby="conception">
+    <p class="kicker">Conception</p>
+    <h2 id="conception">Des besoins aux solutions</h2>
+    <p>Analyse des deux parcours, comparaison de pratiques sur les quatre références, puis rédaction des contenus et implémentation en HTML, CSS et JavaScript. Les scénarios ci-dessous sont fictifs et structurent la démonstration et les futurs tests avec des participants.</p>
+    <div class="entry">
+      <h3>Vision · Camille consulte les horaires avec VoiceOver</h3>
+      <p>Camille navigue par titres et liens depuis son téléphone. Un titre de page précis, une hiérarchie régulière, un lien d’évitement et une alternative à la photo permettent d’identifier la page et de rejoindre son contenu. Le zoom, les fonds unis et le contraste renforcé aident aussi une personne malvoyante ou gênée par un soleil intense.</p>
+    </div>
+    <div class="entry">
+      <h3>Audition · Samira pose une question sans appeler</h3>
+      <p>Samira est sourde et veut vérifier un service avant de se déplacer. L’adresse e-mail est visible et la relecture du brouillon comme les erreurs sont écrites. Le même canal aide une personne dont l’audition est temporairement réduite ou qui consulte le site dans un lieu bruyant.</p>
+    </div>
+    <div class="entry">
+      <h3>Motricité · Alex remplit le formulaire au clavier</h3>
+      <p>Alex limite l’usage de la souris en raison de sa motricité fine. Les liens et champs natifs suivent l’ordre du contenu. Le contour du focus reste visible et les liens d’erreur amènent au champ à corriger. Une blessure au poignet peut créer momentanément des besoins similaires.</p>
+    </div>
+    <div class="entry">
+      <h3>Cognition et sensorialité · Noa prépare sa venue</h3>
+      <p>Noa est autiste et souhaite repérer l’accueil avant sa visite. La navigation reste au même endroit, les consignes utilisent des termes concrets et les informations sont stables à l’écran. La relecture et la conservation de la saisie pendant la correction aident aussi en cas de fatigue ou d’interruption.</p>
+    </div>
+
+    <div class="entry">
+      <h3>Pratiques retenues des quatre références</h3>
+      <ul>
+        <li><strong>Chanel.</strong> Lien vers le contenu principal et commande de contraste élevé. Le prototype reprend les deux principes. <a href="https://www.chanel.com/fr/">Accueil Chanel</a> · <a href="https://www.chanel.com/fr/accessibility_page/">Déclaration Chanel</a>.</li>
+        <li><strong>Apple.</strong> Catégories visibles dans la navigation et besoins de vision, d’audition, de mobilité et de cognition nommés sur la page Accessibilité. Le prototype adopte des libellés courts et des entrées stables. <a href="https://www.apple.com/fr/">Accueil Apple</a> · <a href="https://www.apple.com/fr/accessibility/">Accessibilité Apple</a>.</li>
+        <li><strong>Digital Handicap.</strong> Les descriptions s’organisent par activités et l’association fait participer des personnes handicapées aux tests. Le projet retient une structure par tâches et prévoit des scénarios pour ces essais. <a href="https://www.digitalhandicap.fr/">Accueil Digital Handicap</a>.</li>
+        <li><strong>Houra.</strong> La page contact donne accès à plusieurs canaux et annonce les champs requis. Le prototype rend cette information explicite pour chaque champ. <a href="https://www.houra.fr/contacter-houra">Contact Houra</a> · <a href="https://www.houra.fr/accessibilite">Déclaration Houra</a>.</li>
+      </ul>
+      <p class="note">Chanel déclare une conformité partielle et Houra déclare une non-conformité. La comparaison porte sur les pratiques détaillées ci-dessus.</p>
+    </div>
+  </section>
+
+  <section class="sheet" aria-labelledby="grille">
+    <p class="kicker">Évaluation du prototype</p>
+    <h2 id="grille">Grille de 20 critères</h2>
+    <p><strong>OK</strong> indique un résultat favorable sur le contrôle décrit. <strong>NA</strong> indique l’absence du contenu concerné. <strong>Partiel</strong> signale qu’une partie du test reste à réaliser. Cette grille ciblée ne produit pas de taux de conformité.</p>
+    <div class="table-scroll" role="region" aria-label="Grille de résultats par page" tabindex="0">
+      <table class="criteria">
+        <caption>Contrôles basés sur le RGAA 4.1.2</caption>
+        <thead><tr><th scope="col">Critère</th><th scope="col">Accueil</th><th scope="col">Contact</th><th scope="col">Observation</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1.1 · Alternative d’image</th><td>OK</td><td>NA</td><td>Attribut <code>alt</code> sur l’unique photo informative.</td></tr>
+          <tr><th scope="row">1.3 · Pertinence de l’alternative</th><td>OK</td><td>NA</td><td>La façade et le tram sont identifiables dans la photo et le texte.</td></tr>
+          <tr><th scope="row">3.1 · Information et couleur</th><td>OK</td><td>OK</td><td>Soulignement de la page active, erreurs écrites et état du bouton exposé.</td></tr>
+          <tr><th scope="row">3.2 · Contraste du texte</th><td>OK</td><td>OK</td><td>Contrôles axe-core et calcul de paires, dont la zone de message.</td></tr>
+          <tr><th scope="row">3.3 · Contraste des composants</th><td>OK</td><td>OK</td><td>Les bordures de champs et le focus dépassent 3:1 sur les fonds adjacents.</td></tr>
+          <tr><th scope="row">4.1 · Alternatives des médias temporels</th><td>NA</td><td>NA</td><td>Les deux pages diffusent les informations sous forme de texte et d’image fixe.</td></tr>
+          <tr><th scope="row">6.1 · Liens explicites</th><td>OK</td><td>OK</td><td>Destinations identifiables dans le texte des liens ou leur contexte.</td></tr>
+          <tr><th scope="row">7.1 · Scripts et aides techniques</th><td>Partiel</td><td>Partiel</td><td>Arbre Chromium contrôlé. Restitution VoiceOver et NVDA à vérifier.</td></tr>
+          <tr><th scope="row">7.3 · Contrôle des scripts</th><td>OK</td><td>OK</td><td>Boutons et liens natifs. Contraste et formulaire exercés au clavier.</td></tr>
+          <tr><th scope="row">8.3 · Langue par défaut</th><td>OK</td><td>OK</td><td><code>lang="fr"</code> sur la racine des deux documents.</td></tr>
+          <tr><th scope="row">8.5 · Présence du titre de page</th><td>OK</td><td>OK</td><td>Titres distincts « Accueil » et « Contact » avec le nom du centre.</td></tr>
+          <tr><th scope="row">9.1 · Hiérarchie des titres</th><td>OK</td><td>OK</td><td>Un <code>h1</code> par page. Les <code>h2</code> et <code>h3</code> suivent l’organisation des contenus.</td></tr>
+          <tr><th scope="row">9.2 · Structure du document</th><td>OK</td><td>OK</td><td>En-tête, navigation, contenu principal et pied de page identifiables.</td></tr>
+          <tr><th scope="row">10.4 · Taille du texte à 200 %</th><td>Partiel</td><td>Partiel</td><td>Essai avec taille de police racine doublée. Zoom natif à compléter.</td></tr>
+          <tr><th scope="row">10.7 · Visibilité du focus</th><td>OK</td><td>OK</td><td>Contour visible selon le fond, y compris sur les cibles de navigation et d’erreur.</td></tr>
+          <tr><th scope="row">10.11 · Redistribution du contenu</th><td>OK</td><td>OK</td><td>Largeur de 320 px CSS sans débordement horizontal du document.</td></tr>
+          <tr><th scope="row">11.1 · Étiquettes des champs</th><td>NA</td><td>OK</td><td>Association de chaque <code>label</code> à son contrôle via <code>for</code> et <code>id</code>.</td></tr>
+          <tr><th scope="row">11.10 · Contrôle de saisie</th><td>NA</td><td>OK</td><td>Champs requis annoncés, erreurs localisées et associées par <code>aria-describedby</code>.</td></tr>
+          <tr><th scope="row">12.7 · Accès rapide au contenu</th><td>OK</td><td>OK</td><td>Premier lien au clavier. Activation contrôlée jusqu’au contenu principal.</td></tr>
+          <tr><th scope="row">12.8 · Ordre de tabulation</th><td>OK</td><td>OK</td><td>Ordre du DOM suivi. Le focus rejoint le récapitulatif ou l’aperçu au moment attendu.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Référentiels consultés · <a href="https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/">Critères et tests RGAA 4.1.2</a> · <a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a>.</p>
+  </section>
+
+  <section class="sheet" aria-labelledby="verification">
+    <p class="kicker">Reproduction des essais</p>
+    <h2 id="verification">Conditions, résultats et suites</h2>
+    <p><strong>Environnement.</strong> Windows, Microsoft Edge 158 et Playwright. Vérification du DOM et de l’arbre d’accessibilité Chromium. Contrôles axe-core 4.10.3 sur neuf états, dont le contraste renforcé, l’affichage mobile, les erreurs et l’aperçu du message. L’outil n’a signalé aucune violation sur les règles exécutées. Les contrôles de contraste délégués à la revue concernent des symboles décoratifs et la zone de message, dont les couleurs ont été vérifiées par calcul.</p>
+
+    <h3>Valeurs de contraste mesurées</h3>
+    <table>
+      <caption>Rapports calculés à partir des couleurs CSS</caption>
+      <thead><tr><th scope="col">Élément</th><th scope="col">Couleurs</th><th scope="col">Rapport</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Texte principal sur fond de page</th><td><code>#271f1c</code> / <code>#fffdf9</code></td><td>15,91:1</td></tr>
+        <tr><th scope="row">Texte secondaire sur fond de l’accueil</th><td><code>#56483f</code> / <code>#f6e5da</code></td><td>7,16:1</td></tr>
+        <tr><th scope="row">Texte d’un bouton principal</th><td><code>#ffffff</code> / <code>#8d3022</code></td><td>8,14:1</td></tr>
+        <tr><th scope="row">Contour des champs sur blanc</th><td><code>#746257</code> / <code>#ffffff</code></td><td>5,79:1</td></tr>
+        <tr><th scope="row">Focus sur fond pêche</th><td><code>#144f71</code> / <code>#f6e5da</code></td><td>7,18:1</td></tr>
+        <tr><th scope="row">Texte d’erreur dans le récapitulatif</th><td><code>#982819</code> / <code>#fdf0eb</code></td><td>7,10:1</td></tr>
+        <tr><th scope="row">Accent sur fond foncé en mode renforcé</th><td><code>#ffe568</code> / <code>#1c1c1c</code></td><td>13,52:1</td></tr>
+      </tbody>
+    </table>
+
+    <div class="entry">
+      <h3>Parcours vérifiés</h3>
+      <ol>
+        <li>Appuyer sur Tab, activer « Aller au contenu principal » et reprendre la tabulation dans le contenu. Activer le contraste avec Espace et retrouver la préférence sur l’autre page servie à la même adresse.</li>
+        <li>Sur Contact, demander la relecture avec tous les champs vides. Vérifier les trois erreurs et activer le lien vers l’adresse e-mail. Saisir une adresse incorrecte, puis la corriger. Un message composé d’espaces produit une erreur.</li>
+        <li>Saisir une adresse fictive, choisir un sujet, puis écrire un message sur deux lignes. Vérifier l’aperçu, le lien <code>mailto:</code> et la reprise de la saisie depuis « Modifier mon message ». L’essai s’arrête à la préparation du brouillon.</li>
+        <li>Rejouer les pages à 320, 390, 768 et 1 280 px CSS. Examiner la taille de police racine à 200 % avec espacement augmenté. Désactiver JavaScript et vérifier l’accès à l’e-mail sur la page Contact.</li>
+      </ol>
+    </div>
+
+    <div class="entry">
+      <h3>Essais à compléter avant mise en production</h3>
+      <p>Rejouer les tâches avec VoiceOver et Safari sur iPhone et macOS, puis avec NVDA sur Windows. Vérifier l’annonce des titres, des champs, de leur état et de l’aperçu. Faire tester les parcours par des personnes concernées, notamment la compréhension des horaires, l’usage sans appel et la correction d’un champ. Vérifier le zoom natif et la remise effective du message quand un mécanisme d’envoi sera intégré.</p>
+      <p class="note">Le prototype prépare un e-mail localement. Une application de messagerie configurée prend le relais quand l’utilisateur l’ouvre. L’envoi dans cette application reste à son initiative.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

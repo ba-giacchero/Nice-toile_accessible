@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Adresse, téléphone et e-mail de l’accueil de Nice Étoile. Préparez un message pour le centre commercial.">
+  <title>Contact | Nice Étoile</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Nice Étoile — accueil">
+        <span class="star" aria-hidden="true">✦</span> Nice Étoile
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#visite">Préparer ma visite</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="contrast-button" id="contraste" type="button" aria-pressed="false" hidden>
+        <span class="contrast-icon" aria-hidden="true"></span> Contraste renforcé
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="page-hero">
+      <div class="wrap page-hero-inner">
+        <div>
+          <h1>Contacter le centre</h1>
+          <p class="intro">Une question sur les horaires, les services ou l’accès au centre ? Écrivez-nous, appelez-nous ou passez à l’accueil.</p>
+        </div>
+        <span class="hero-star" aria-hidden="true">✦</span>
+      </div>
+    </div>
+
+    <div class="wrap section contact-grid">
+      <section class="contact-details" aria-labelledby="coordonnees">
+        <h2 id="coordonnees">Nos coordonnées</h2>
+        <dl>
+          <div>
+            <dt>Par e-mail</dt>
+            <dd><a href="mailto:contact@nicetoile.com">contact@nicetoile.com</a></dd>
+          </div>
+          <div>
+            <dt>Par téléphone</dt>
+            <dd><a href="tel:+33492173817">04 92 17 38 17</a></dd>
+          </div>
+          <div>
+            <dt>Sur place</dt>
+            <dd>Accueil du centre, niveau 0<br>30 avenue Jean Médecin<br>06000 Nice</dd>
+            <dd><a href="index.html#visite">Accès et transports</a></dd>
+          </div>
+          <div>
+            <dt>Horaires de l’accueil</dt>
+            <dd>Du lundi au samedi, de 10 h à 19 h 30.<br>Le dimanche, de 11 h à 19 h.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="form-panel" aria-labelledby="titre-formulaire">
+        <h2 id="titre-formulaire">Préparer un message</h2>
+        <p>Vous pourrez relire votre message, puis l’envoyer depuis votre messagerie. Vous pouvez aussi utiliser le <a href="https://www.nicetoile.com/contact">formulaire du site officiel</a>.</p>
+        <noscript><p>Le formulaire de préparation nécessite JavaScript. Vous pouvez écrire à <a href="mailto:contact@nicetoile.com">contact@nicetoile.com</a>.</p></noscript>
+        <form id="message-form" novalidate hidden>
+          <p class="required-note">Les champs indiqués « obligatoire » doivent être remplis.</p>
+          <div class="error-summary" id="erreurs" hidden>
+            <h3 id="titre-erreurs" tabindex="-1">Corrigez les champs suivants</h3>
+            <ul id="liste-erreurs"></ul>
+          </div>
+          <div class="field">
+            <label for="nom">Nom <span>(facultatif)</span></label>
+            <input id="nom" type="text" autocomplete="name" maxlength="80">
+          </div>
+          <div class="field">
+            <label for="email">Adresse e-mail <span>(obligatoire)</span></label>
+            <input id="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="aide-email">
+            <p class="field-help" id="aide-email">Exemple d’adresse e-mail : nom@exemple.fr</p>
+            <p class="field-error" id="erreur-email" hidden></p>
+          </div>
+          <div class="field">
+            <label for="sujet">Sujet <span>(obligatoire)</span></label>
+            <select id="sujet" required>
+              <option value="">Choisissez un sujet</option>
+              <option>Horaires et accès</option>
+              <option>Accessibilité et services</option>
+              <option>Boutiques et restaurants</option>
+              <option>Autre demande</option>
+            </select>
+            <p class="field-error" id="erreur-sujet" hidden></p>
+          </div>
+          <div class="field">
+            <label for="message">Votre message <span>(obligatoire)</span></label>
+            <textarea id="message" rows="5" maxlength="1000" required aria-describedby="aide-message"></textarea>
+            <p class="field-help" id="aide-message">1 000 caractères maximum.</p>
+            <p class="field-error" id="erreur-message" hidden></p>
+          </div>
+          <button type="submit" class="button">Relire mon message <span aria-hidden="true">→</span></button>
+        </form>
+
+        <section class="message-preview" id="apercu" aria-labelledby="titre-apercu" hidden>
+          <h3 id="titre-apercu" tabindex="-1">Votre message est prêt à être relu</h3>
+          <p>L’envoi se fait dans votre application de messagerie.</p>
+          <dl>
+            <div><dt>Destinataire</dt><dd>contact@nicetoile.com</dd></div>
+            <div><dt>Sujet et message</dt><dd id="texte-apercu"></dd></div>
+          </dl>
+          <a class="button" id="ouvrir-message" href="mailto:contact@nicetoile.com">Ouvrir mon application de messagerie</a>
+          <button class="button button-outline" id="modifier-message" type="button">Modifier mon message</button>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <p class="wordmark"><span class="star" aria-hidden="true">✦</span> Nice Étoile</p>
+          <p>30 avenue Jean Médecin · 06000 Nice</p>
+        </div>
+        <nav aria-label="Pied de page">
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://www.nicetoile.com/">Site officiel de Nice Étoile</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <p>Prototype pédagogique · Projet d’accessibilité numérique</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

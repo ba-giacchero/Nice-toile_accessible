@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Horaires, boutiques, transports et services du centre commercial Nice Étoile à Nice.">
+  <title>Accueil | Nice Étoile</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html" aria-label="Nice Étoile — accueil">
+        <span class="star" aria-hidden="true">✦</span> Nice Étoile
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="#visite">Préparer ma visite</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="contrast-button" id="contraste" type="button" aria-pressed="false" hidden>
+        <span class="contrast-icon" aria-hidden="true"></span> Contraste renforcé
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Centre commercial · Nice</p>
+          <h1>Bienvenue à<br>Nice Étoile</h1>
+          <p class="intro">Retrouvez les boutiques, les restaurants et les services du centre, avenue Jean Médecin.</p>
+          <div class="actions">
+            <a class="button" href="#visite">Préparer ma visite <span aria-hidden="true">↓</span></a>
+            <a class="button button-outline" href="contact.html">Contacter le centre</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/nicetoile.webp" width="1440" height="1080" alt="Un tramway passe devant la façade vitrée de Nice Étoile, avenue Jean Médecin.">
+          <figcaption>Nice Étoile, photo d’archive de 2008</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="summary-bar">
+      <div class="wrap">
+        <dl class="quick-facts">
+          <div>
+            <dt><span class="fact-icon" aria-hidden="true">◷</span> Horaires du centre</dt>
+            <dd>Lun. au sam. · 9 h 30 à 20 h<br>Dimanche · 11 h à 19 h</dd>
+          </div>
+          <div>
+            <dt><span class="fact-icon" aria-hidden="true">⌖</span> Adresse</dt>
+            <dd>30 avenue Jean Médecin<br>06000 Nice</dd>
+          </div>
+          <div>
+            <dt><span class="fact-icon" aria-hidden="true">i</span> Accueil du centre</dt>
+            <dd>Niveau 0<br><a href="tel:+33492173817">04 92 17 38 17</a></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <section class="wrap section" aria-labelledby="titre-explorer">
+      <h2 id="titre-explorer">Dans le centre</h2>
+      <div class="card-grid">
+        <article class="card card-peach">
+          <h3>Boutiques</h3>
+          <p>Mode, beauté, culture et maison. Retrouvez les enseignes et leurs horaires.</p>
+          <a class="text-link" href="https://www.nicetoile.com/boutiques">Voir la liste des boutiques <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card card-cream">
+          <h3>Restaurants</h3>
+          <p>Une pause café, un déjeuner ou un goûter pendant votre visite.</p>
+          <a class="text-link" href="https://www.nicetoile.com/restaurants">Voir la liste des restaurants <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="card card-sage">
+          <h3>Services et accessibilité</h3>
+          <p>Repérez l’accueil, le prêt de fauteuils roulants et les places de stationnement réservées.</p>
+          <a class="text-link" href="#services">Voir les services d’accessibilité <span aria-hidden="true">↓</span></a>
+        </article>
+      </div>
+    </section>
+
+    <div class="visit-section">
+      <section class="wrap section" aria-labelledby="visite">
+        <h2 id="visite" tabindex="-1">Préparer ma visite</h2>
+        <div class="visit-grid">
+          <section aria-labelledby="titre-acces">
+            <h3 id="titre-acces">Venir à Nice Étoile</h3>
+            <p>30 avenue Jean Médecin, 06000 Nice.</p>
+            <dl class="transport">
+              <div><dt>Tramway</dt><dd>Lignes 1 et 2, arrêt Jean Médecin.</dd></div>
+              <div><dt>Train</dt><dd>La gare Nice-Ville se trouve à environ 10 minutes à pied.</dd></div>
+              <div><dt>Voiture</dt><dd>Parking ouvert 24 h sur 24. Entrées boulevard Dubouchage, rue Lamartine et rue Paul Déroulède.</dd></div>
+            </dl>
+            <a class="text-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nice+%C3%89toile%2C+30+avenue+Jean+M%C3%A9decin%2C+06000+Nice">Calculer un itinéraire avec Google Maps <span aria-hidden="true">↗</span></a>
+          </section>
+          <section class="visit-card" aria-labelledby="services">
+            <h3 id="services" tabindex="-1">Services d’accessibilité</h3>
+            <ul>
+              <li>Accueil du centre au niveau 0.</li>
+              <li>Prêt de fauteuils roulants à l’accueil.</li>
+              <li>Places réservées aux personnes à mobilité réduite dans le parking.</li>
+            </ul>
+            <p><strong>Horaires de l’accueil</strong><br>Du lundi au samedi, de 10 h à 19 h 30.<br>Le dimanche, de 11 h à 19 h.</p>
+            <a class="text-link" href="contact.html">Poser une question sur votre visite <span aria-hidden="true">→</span></a>
+          </section>
+        </div>
+        <p class="hours-note">Les horaires de certaines enseignes et des jours fériés peuvent varier. <a href="https://www.nicetoile.com/informations">Consulter les horaires sur le site officiel</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <p class="wordmark"><span class="star" aria-hidden="true">✦</span> Nice Étoile</p>
+          <p>30 avenue Jean Médecin · 06000 Nice</p>
+        </div>
+        <nav aria-label="Pied de page">
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://www.nicetoile.com/">Site officiel de Nice Étoile</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <p>Prototype pédagogique · Projet d’accessibilité numérique</p>
+        <p>Photo redimensionnée · <a href="https://commons.wikimedia.org/wiki/File:Nicetoile.jpg">mpd01605, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.fr">CC BY-SA 2.0</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
